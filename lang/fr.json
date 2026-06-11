@@ -1,0 +1,58 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "about": "À propos",
+    "services": "Services",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Études d'ingénierie <br>Génie civil & hydraulique",
+    "subtitle": "Analyse, conception et suivi de vos projets d'infrastructure.",
+    "cta": "Nos services"
+  },
+  "about": {
+    "title": "À propos de MK-Services",
+    "mission_title": "Notre Mission",
+    "mission_text": "Nous nous engageons à fournir des solutions d'ingénierie innovantes et durables pour les projets civils et hydrauliques, en combinant expertise technique et respect des délais.",
+    "vision_title": "Notre Vision",
+    "vision_text": "Devenir un partenaire de confiance dans le domaine de l'ingénierie au Maroc et au-delà, reconnu pour notre excellence et notre professionnalisme.",
+    "values_title": "Nos Valeurs",
+    "value1": "Qualité et précision dans chaque projet",
+    "value2": "Respect des normes et des réglementations",
+    "value3": "Innovation et approche moderne",
+    "value4": "Proximité et écoute client"
+  },
+  "services": {
+    "title": "Nos Services",
+    "item1_title": "Études de sol",
+    "item1_desc": "Analyse géotechnique et caractérisation des sols pour fondations et structures.",
+    "item2_title": "Modélisation hydraulique",
+    "item2_desc": "Simulation des écoulements et dimensionnement des réseaux d'eau.",
+    "item3_title": "Dimensionnement structural",
+    "item3_desc": "Calcul et conception des structures en béton armé et acier.",
+    "item4_title": "Contrôle de qualité",
+    "item4_desc": "Suivi technique et contrôle des travaux sur site.",
+    "item5_title": "Études environnementales",
+    "item5_desc": "Évaluation des impacts et solutions durables pour vos projets.",
+    "item6_title": "Conseil technique",
+    "item6_desc": "Accompagnement expert pour vos projets d'infrastructure."
+  },
+  "contact": {
+    "title": "Contactez-nous",
+    "name_label": "Nom complet",
+    "name_placeholder": "Entrez votre nom",
+    "email_label": "Adresse e-mail",
+    "email_placeholder": "Entrez votre e-mail",
+    "subject_label": "Objet",
+    "subject_placeholder": "Objet de votre message",
+    "message_label": "Message",
+    "message_placeholder": "Écrivez votre message ici...",
+    "submit_btn": "Envoyer le message"
+  },
+  "page": {
+    "title": "MK-Services"
+  },
+  "footer": {
+    "rights": "Tous droits réservés."
+  }
+}

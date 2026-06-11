@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title data-key="page.title">Contact - MK-Services</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">MK-Services</div>
+    <nav>
+      <a href="index.html" data-key="nav.home">Accueil</a>
+      <a href="about.html" data-key="nav.about">À propos</a>
+      <a href="services.html" data-key="nav.services">Services</a>
+      <a href="contact.html" data-key="nav.contact">Contact</a>
+    </nav>
+    <select id="lang-select">
+      <option value="fr">FR</option>
+      <option value="en">EN</option>
+      <option value="ar">AR</option>
+    </select>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <h1 data-key="contact.title">Contactez-nous</h1>
+    </section>
+
+    <section class="contact-section">
+      <div class="contact-container">
+        <form id="contact-form" action="https://formspree.io/f/mvojyopy" method="POST">
+          <div class="form-group">
+            <label for="name" data-key="contact.name_label">Nom complet</label>
+            <input type="text" id="name" name="name" required data-key="contact.name_placeholder">
+          </div>
+
+          <div class="form-group">
+            <label for="email" data-key="contact.email_label">Adresse e-mail</label>
+            <input type="email" id="email" name="_replyto" required data-key="contact.email_placeholder">
+          </div>
+
+          <div class="form-group">
+            <label for="subject" data-key="contact.subject_label">Objet</label>
+            <input type="text" id="subject" name="subject" required data-key="contact.subject_placeholder">
+          </div>
+
+          <div class="form-group">
+            <label for="message" data-key="contact.message_label">Message</label>
+            <textarea id="message" name="message" rows="5" required data-key="contact.message_placeholder"></textarea>
+          </div>
+
+          <button type="submit" class="btn" data-key="contact.submit_btn">Envoyer le message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> MK-Services – <span data-key="footer.rights">Tous droits réservés.</span></p>
+    <div class="lang-links">
+      <a href="?lang=fr">FR</a> |
+      <a href="?lang=en">EN</a> |
+      <a href="?lang=ar">AR</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/form.js"></script>
+</body>
+</html>

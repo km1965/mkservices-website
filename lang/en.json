@@ -1,0 +1,58 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Engineering Studies <br>Civil & Hydraulic Engineering",
+    "subtitle": "Analysis, design and monitoring of your infrastructure projects.",
+    "cta": "Our Services"
+  },
+  "about": {
+    "title": "About MK-Services",
+    "mission_title": "Our Mission",
+    "mission_text": "We are committed to providing innovative and sustainable engineering solutions for civil and hydraulic projects, combining technical expertise with timely delivery.",
+    "vision_title": "Our Vision",
+    "vision_text": "To become a trusted partner in the engineering field in Morocco and beyond, recognized for our excellence and professionalism.",
+    "values_title": "Our Values",
+    "value1": "Quality and precision in every project",
+    "value2": "Compliance with standards and regulations",
+    "value3": "Innovation and modern approach",
+    "value4": "Proximity and client listening"
+  },
+  "services": {
+    "title": "Our Services",
+    "item1_title": "Soil Studies",
+    "item1_desc": "Geotechnical analysis and soil characterization for foundations and structures.",
+    "item2_title": "Hydraulic Modeling",
+    "item2_desc": "Flow simulation and water network sizing.",
+    "item3_title": "Structural Design",
+    "item3_desc": "Calculation and design of reinforced concrete and steel structures.",
+    "item4_title": "Quality Control",
+    "item4_desc": "Technical supervision and on-site works control.",
+    "item5_title": "Environmental Studies",
+    "item5_desc": "Impact assessment and sustainable solutions for your projects.",
+    "item6_title": "Technical Consulting",
+    "item6_desc": "Expert support for your infrastructure projects."
+  },
+  "contact": {
+    "title": "Contact Us",
+    "name_label": "Full Name",
+    "name_placeholder": "Enter your name",
+    "email_label": "Email Address",
+    "email_placeholder": "Enter your email",
+    "subject_label": "Subject",
+    "subject_placeholder": "Subject of your message",
+    "message_label": "Message",
+    "message_placeholder": "Write your message here...",
+    "submit_btn": "Send Message"
+  },
+  "page": {
+    "title": "MK-Services"
+  },
+  "footer": {
+    "rights": "All rights reserved."
+  }
+}
